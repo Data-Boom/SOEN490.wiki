@@ -13,8 +13,10 @@ These are the videos to each of the acceptance tests that need to be signed off 
 ---
 
 ## AT-1 Graph Features
-[AT-1](https://github.com/Data-Boom/SOEN490/issues/110)
-[AT-1 with Changes](https://github.com/Data-Boom/SOEN490/issues/318)
+Link to [AT-1](https://github.com/Data-Boom/SOEN490/issues/110)
+<br>
+Link to [AT-1 with Changes](https://github.com/Data-Boom/SOEN490/issues/318)
+<br>
 
 ## AT-2 Upload File Feature
 [AT-2](https://github.com/Data-Boom/SOEN490/issues/111)
