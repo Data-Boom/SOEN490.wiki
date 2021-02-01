@@ -40,7 +40,4 @@ Link to [AT-2 with changes](https://github.com/Data-Boom/SOEN490/issues/330)
 [AT-6](https://github.com/Data-Boom/SOEN490/issues/328)
 
 ## AT-7 Admin Review Feature
-[AT-7]
-
-## AT-
-[AT-](https://github.com/Data-Boom/SOEN490/issues/)
+[AT-7](https://github.com/Data-Boom/SOEN490/issues/332)
