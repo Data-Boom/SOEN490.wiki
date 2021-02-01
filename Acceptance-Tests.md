@@ -10,9 +10,9 @@ These are the videos to each of the acceptance tests that need to be signed off 
 <br>
 [AT-5 Save A Graph Feature](https://github.com/Data-Boom/SOEN490/wiki/Acceptance-Tests#AT-5)
 <br>
-[AT-6 Password Reset Feature] (https://github.com/Data-Boom/SOEN490/wiki/Acceptance-Tests#AT-6)
+[AT-6 Password Reset Feature](https://github.com/Data-Boom/SOEN490/wiki/Acceptance-Tests#AT-6)
 <br>
-[AT-7 File Upload Feature] (https://github.com/Data-Boom/SOEN490/wiki/Acceptance-Tests#AT-7)
+[AT-7 File Upload Feature](https://github.com/Data-Boom/SOEN490/wiki/Acceptance-Tests#AT-7)
 ---
 
 ## AT-1 Graph Features
@@ -37,7 +37,7 @@ Link to [AT-1 with Changes](https://github.com/Data-Boom/SOEN490/issues/318)
 [AT-6](https://github.com/Data-Boom/SOEN490/issues/328)
 
 ## AT-7 File Upload Feature
-[AT-7] (https://github.com/Data-Boom/SOEN490/issues/330)
+[AT-7](https://github.com/Data-Boom/SOEN490/issues/330)
 
 ## AT-
 [AT-](https://github.com/Data-Boom/SOEN490/issues/)
