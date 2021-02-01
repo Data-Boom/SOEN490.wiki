@@ -22,7 +22,7 @@ Link to [AT-1 with changes](https://github.com/Data-Boom/SOEN490/issues/318)
 <br>
 
 ## AT-2 Upload File Feature
-[AT-2](https://github.com/Data-Boom/SOEN490/issues/111)
+Link to [AT-2](https://github.com/Data-Boom/SOEN490/issues/111)
 <br>
 Link to [AT-2 with changes](https://github.com/Data-Boom/SOEN490/issues/330)
 <br>
