@@ -26,6 +26,7 @@
 - Check to see if we can zoom in Y direction (the same as the X direction)
 - Move the blue button to off the graph
 - Remove the scrollbars on the PNG
+- Scale lg/log
 
 --- 
 
