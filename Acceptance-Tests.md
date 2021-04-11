@@ -24,8 +24,6 @@ These are the videos to each of the acceptance tests that need to be signed off 
 <br>
 [AT-12 Saved Datasets Feature](https://github.com/Data-Boom/SOEN490/wiki/Acceptance-Tests#AT-12)
 <br>
-
-<br>
 [AT-14 Dataset Page Feature](https://github.com/Data-Boom/SOEN490/wiki/Acceptance-Tests#AT-14)
 <br>
 [AT-15 Email/Password Validation Feature](https://github.com/Data-Boom/SOEN490/wiki/Acceptance-Tests#AT-15)
