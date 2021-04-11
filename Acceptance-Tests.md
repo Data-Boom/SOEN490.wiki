@@ -38,15 +38,14 @@ These are the videos to each of the acceptance tests that need to be signed off 
 <br>
 [AT-19 Datasets Per Page Feature](https://github.com/Data-Boom/SOEN490/wiki/Acceptance-Tests#AT-19)
 <br>
-[AT-20 Saved Datasets Feature](https://github.com/Data-Boom/SOEN490/wiki/Acceptance-Tests#AT-20)
+[AT-20 Add New Materials Feature](https://github.com/Data-Boom/SOEN490/wiki/Acceptance-Tests#AT-20)
 <br>
 [AT-21 Auto-Suggestion Variable Name Feature](https://github.com/Data-Boom/SOEN490/wiki/Acceptance-Tests#AT-21)
 <br>
 [AT-22 Deployment Feature](https://github.com/Data-Boom/SOEN490/wiki/Acceptance-Tests#AT-22)
 <br>
 [AT-23 Download Data Feature](https://github.com/Data-Boom/SOEN490/wiki/Acceptance-Tests#AT-23)
-<br>
-[AT-24 Add New Materials Feature](https://github.com/Data-Boom/SOEN490/wiki/Acceptance-Tests#AT-24)
+
 ---
 
 ## AT-1 Graph Features
@@ -147,7 +146,7 @@ Link to [AT-2 with changes](https://github.com/Data-Boom/SOEN490/issues/330)
 
 [AT-19]()
 --
-## AT-20 Saved Datasets Feature
+## AT-20 Add New Materials Feature
 [System Test]()<br>
 
 [AT-20]()
@@ -166,9 +165,4 @@ Link to [AT-2 with changes](https://github.com/Data-Boom/SOEN490/issues/330)
 [System Test]()<br>
 
 [AT-23]()
---
-## AT-24 Add New Materials Feature
-[System Test]()<br>
-
-[AT-24]()
 --
