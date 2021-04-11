@@ -24,7 +24,7 @@ These are the videos to each of the acceptance tests that need to be signed off 
 <br>
 [AT-12 Saved Datasets Feature](https://github.com/Data-Boom/SOEN490/wiki/Acceptance-Tests#AT-12)
 <br>
-[AT-13 Sign Out Feature](https://github.com/Data-Boom/SOEN490/wiki/Acceptance-Tests#AT-13)
+
 <br>
 [AT-14 Dataset Page Feature](https://github.com/Data-Boom/SOEN490/wiki/Acceptance-Tests#AT-14)
 <br>
@@ -111,10 +111,7 @@ Link to [AT-2 with changes](https://github.com/Data-Boom/SOEN490/issues/330)
 
 [AT-12]()
 --
-## AT-13 Sign Out Feature
-[System Test]()<br>
 
-[AT-13]()
 --
 ## AT-14 Dataset Page Feature
 [System Test]()<br>
