@@ -89,80 +89,80 @@ Link to [AT-2 with changes](https://github.com/Data-Boom/SOEN490/issues/330)
 ## AT-8 Add/Remove Admins Feature
 [System Test]()<br>
 
-[AT-8]()
+[AT-8](https://github.com/Data-Boom/SOEN490/issues/542)
 --
 ## AT-9 Add/Remove Categories/Subcategories Feature
 [System Test]()<br>
 
-[AT-9]()
+[AT-9](https://github.com/Data-Boom/SOEN490/issues/543)
 --
 ## AT-10 Unit Management Feature
 [System Test]()<br>
 
-[AT-10]()
+[AT-10](https://github.com/Data-Boom/SOEN490/issues/544)
 --
 ## AT-11 User Dataset Reviewal Page Feature
 [System Test]()<br>
 
-[AT-11]()
+[AT-11](https://github.com/Data-Boom/SOEN490/issues/545)
 --
 ## AT-12 Saved Datasets Feature
 [System Test]()<br>
 
-[AT-12]()
+[AT-12](https://github.com/Data-Boom/SOEN490/issues/546)
 --
 ## AT-13 View Uploaded Datasets Feature
 [System Test]()<br>
 
-[AT-13]()
+[AT-13](https://github.com/Data-Boom/SOEN490/issues/547)
 --
 ## AT-14 Dataset Page Feature
 [System Test]()<br>
 
-[AT-14]()
+[AT-14](https://github.com/Data-Boom/SOEN490/issues/548)
 --
 ## AT-15 Email/Password Validation Feature
 [System Test]()<br>
 
-[AT-15]()
+[AT-15](https://github.com/Data-Boom/SOEN490/issues/549)
 --
 ## AT-16 Cell Analysis Tool Feature
 [System Test]()<br>
 
-[AT-16]()
+[AT-16](https://github.com/Data-Boom/SOEN490/issues/550)
 --
 ## AT-17 Delete Graph State Feature
 [System Test]()<br>
 
-[AT-17]()
+[AT-17](https://github.com/Data-Boom/SOEN490/issues/551)
 --
 ## AT-18 New Graph Features (Colour, Shape, Delete All)
 [System Test]()<br>
 
-[AT-18]()
+[AT-18](https://github.com/Data-Boom/SOEN490/issues/552)
 --
 ## AT-19 Datasets Per Page Feature
 [System Test]()<br>
 
-[AT-19]()
+[AT-19](https://github.com/Data-Boom/SOEN490/issues/553)
 --
 ## AT-20 Add New Materials Feature
 [System Test]()<br>
 
-[AT-20]()
+[AT-20](https://github.com/Data-Boom/SOEN490/issues/554)
 --
 ## AT-21 Auto-Suggestion Variable Name Feature
 [System Test]()<br>
 
-[AT-21]()
+[AT-21](https://github.com/Data-Boom/SOEN490/issues/555)
 --
 ## AT-22 Deployment Feature
 [System Test]()<br>
 
-[AT-22]()
+[AT-22](https://github.com/Data-Boom/SOEN490/issues/556)
 --
 ## AT-23 Download Data Feature
 [System Test]()<br>
 
-[AT-23]()
+[AT-23](https://github.com/Data-Boom/SOEN490/issues/557)
 --
